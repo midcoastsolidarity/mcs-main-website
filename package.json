@@ -1,13 +1,13 @@
 {
   "devDependencies": {
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.0",
-    "markuplint": "^5.4.0",
+    "lint-staged": "^17.7.1",
+    "markuplint": "^5.12.0",
     "pa11y-ci": "^5.0.0",
-    "postcss-html": "^2.0.0",
-    "prettier": "^3.9.10",
-    "stylelint": "^17.15.0",
-    "stylelint-config-standard": "^40.0.0"
+    "postcss-html": "^2.0.1",
+    "prettier": "^3.10.3",
+    "stylelint": "^18.3.0",
+    "stylelint-config-standard": "^41.1.0"
   },
   "scripts": {
     "//0": "--- FORMATTING AND LINTING ---",
@@ -38,11 +38,10 @@
     ]
   },
   "overrides": {
-    "uuid": "^13.0.1",
-    "js-yaml": "^4.2.0",
     "puppeteer": "^25.3.0",
-    "glob@^13": "^14.0.2",
-    "minimatch@^10": "^11.0.1"
+    "css-what@^6": "^8.1.0",
+    "domutils@^3": "^4.1.0",
+    "parse5@^7": "^8.1.1"
   },
   "allowScripts": {
     "puppeteer@25.13.0": true
